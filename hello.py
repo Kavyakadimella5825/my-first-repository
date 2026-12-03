@@ -1,3 +1,8 @@
 print("Hello, GitHub!")
-print("I am learning GitHub step by step.")
-print("This is my first Python file.")
+
+name = "Kavya"
+course = "AI and Data Science"
+
+print("My name is", name)
+print("I am studying", course)
+print("I am learning Git and GitHub!")
